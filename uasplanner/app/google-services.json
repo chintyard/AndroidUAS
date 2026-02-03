@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912502922893",
+    "project_id": "uasplanner",
+    "storage_bucket": "uasplanner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912502922893:android:3abc52c87f7a9ae9e10cc4",
+        "android_client_info": {
+          "package_name": "com.example.uasplanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkPzCnqXCqGzEGd1Zpe0Y2IT3IRtHFw2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
